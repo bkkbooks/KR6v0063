@@ -19,7 +19,7 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0063_000-ZW.yaml, hash: 'sha256:68e30c5130a2a7bdce680273909b35c794ef9a4c6bd2df1e6e0aa65ef6fdc086'}
+  - {seq: 0, filename: KR6v0063_000-ZW.yaml, hash: 'sha256:959b6aa94b3a42a4838e56a3d8edee414e7b73b1305908d25a3c0759ebe241b3'}
   - {seq: 1, filename: KR6v0063_001-ZW.yaml, hash: 'sha256:1e2edb612f47f85587f2c75e084f94454c23b3cef64d16d27fe9bf75446bdd2a'}
   - {seq: 2, filename: KR6v0063_002-ZW.yaml, hash: 'sha256:74a4713f683e5fe2f018ff98166fa2d42761ba0aa2867a6593ba6d5c5419233d'}
   - {seq: 3, filename: KR6v0063_003-ZW.yaml, hash: 'sha256:f9826c68ed4fbfdcce084157a8e4f559ab1fbf29b01f36db35d45781536a580d'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 7, filename: KR6v0063_007-ZW.yaml, hash: 'sha256:f82e2f970ea4014ca2b9e0b6947c0f20d1cd02ff76134747b5a09acd563d6657'}
   - {seq: 8, filename: KR6v0063_008-ZW.yaml, hash: 'sha256:a8d910cbfde0859aca5281a1a09a0e3337547a74e03171f57f6a146dee3ce158'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0063_000-ZW.markers.yaml, hash: 'sha256:bad8bdcd7e5cf85112635b294f5bc67890502adcaaa850a48980147c2fefd664'}
+  - {seq: 0, role: markers, filename: assets/KR6v0063_000-ZW.markers.yaml, hash: 'sha256:62146dd1f7b17dda38562fe58cda6b0cb16aeecf98c3a934b6873acf5130cbcb'}
   - {seq: 1, role: markers, filename: assets/KR6v0063_001-ZW.markers.yaml, hash: 'sha256:06a9489bfd145550af069c40c239c6cc3e87ad98b29936d3e6764e44c3787135'}
   - {seq: 2, role: markers, filename: assets/KR6v0063_002-ZW.markers.yaml, hash: 'sha256:84b3d7a113bfe0c6622d8769c72de311fff3abf5819ca16ac68c1f394f94fc4b'}
   - {seq: 3, role: markers, filename: assets/KR6v0063_003-ZW.markers.yaml, hash: 'sha256:356e98da4ebb9ae27c2e5934dc5a6f3aff53ef3c6d553904a438287f60b453fd'}
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0063_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0063_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 295
     - 295
   label: 錄文
@@ -63,7 +63,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0063_ZW_000-mulu-3
     span:
-    - front
+    - body
     - 297
     - 297
   label: 楞嚴解冤釋結道場教誡儀文
@@ -1879,4 +1879,4 @@ table_of_contents:
   label: 楞嚴解結疏
   type: mulu
   level: 1
-hash: sha256:eb1374fd9d679b7cb06b29cd36321753040a772f02a10219d27d3fc08cf7826e
+hash: sha256:d53a3a7621118a95d40a241526082aa7f2d34cca553679f61046f581f8621a9e
